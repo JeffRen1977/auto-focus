@@ -1,3 +1,8 @@
+> **Companion Code for [*Mobile Computational Photography: From Sensors to AI-Native Imaging*](https://www.amazon.com/Mobile-Computational-Photography-Jianfeng-Ren/dp/9819595215)** (Jianfeng Ren & Junwei Han, Springer, Jan 2027 · ISBN `978-981-95-9521-1` · **$64.99 on Amazon**)  
+> **Chapter 5 — Autofocus System Implementation** · Browse all 10 modules, visual demos, and the full 26-chapter TOC in the [**Main Companion Repository**](https://github.com/JeffRen1977/mobile_computational_photograph).
+
+---
+
 # Autofocus System for Mobile Computational Photography
 
 **This code accompanies Chapter 5 of "Mobile Computational Photography".** See [CHAPTER_5.md](CHAPTER_5.md) for the full chapter mapping and learning objectives.
